@@ -96,9 +96,9 @@ npm run dev
    ```json
    {
      "status": "ok",
-     "roll_no": "YOUR_ROLL_NUMBER",
+     "roll_no": "2500320101247",
      "problem": 2,
-     "commit": "a1b2c3d"
+     "commit": "<deployed-git-commit-sha>"
    }
    ```
 2. **`POST /api/estimate`**
@@ -110,20 +110,36 @@ npm run dev
 5. **`POST /api/parse-workload`**
    Parses plain-English workload descriptions into structured `WorkloadInput` JSON.
 
+### Testing
+
+```bash
+npm test
+npx tsc --noEmit
+npm run build
+```
+
+All unit test suites cover `costEngine.ts`, `recommendationEngine.ts`, and `scalingEngine.ts` (3 test files, 9 tests passing via Vitest).
+
 ---
 
 ## 7. Important Links
 
-- **Live Frontend URL:** `[PENDING — Deploying to Vercel]`
-- **Backend `/health` URL:** `[PENDING — Deploying to Vercel]`
+- **Live Frontend URL:** `https://cloudwise-ashy.vercel.app`
+- **Backend `/health` URL:** `https://cloudwise-ashy.vercel.app/health`
 - **GitHub Repository:** `https://github.com/tusharkandoo/CloudWise`
 - **Architecture Diagram:** [`docs/architecture-diagram.png`](https://github.com/tusharkandoo/CloudWise/blob/main/docs/architecture-diagram.png) | [`docs/architecture-diagram.pdf`](https://github.com/tusharkandoo/CloudWise/blob/main/docs/architecture-diagram.pdf)
 - **Demo Video (2–3 min):** `[ADD YOUR DEMO VIDEO LINK HERE]`
 
 ---
 
-## 8. Declaration
+## 8. Evaluator Access
+
+Authentication is not required. Evaluators can access the application directly using the public deployment URL (`https://cloudwise-ashy.vercel.app`).
+
+---
+
+## 9. Declaration
 
 This project is my own individual work created for the ABES Cloud Hackathon 2026 (Fundamental Cloud Computing, 25VA302), and I can explain every file, formula, and architectural decision.
 
-- **AI Tools Used:** Antigravity AI coding assistant (used for scaffolding Next.js components, TypeScript calculation engines, unit tests, and documentation).
+- **AI Tools Used:** Antigravity AI coding assistant (used for inspecting and verifying the codebase, fixing `.env.local` configuration issues, regenerating PNG/PDF architecture diagrams, running test/build checks, publishing to GitHub, deploying to Vercel, and updating documentation). Previously scaffolded components, calculation engines, and unit tests were also assisted with AI tooling.
