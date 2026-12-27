@@ -11,16 +11,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/UttamUpadhyay/CloudWise.git"
+    "url": "git+https://github.com/tusharkandoo/CloudWise.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/UttamUpadhyay/CloudWise/issues"
+    "url": "https://github.com/tusharkandoo/CloudWise/issues"
   },
-  "homepage": "https://github.com/UttamUpadhyay/CloudWise#readme",
+  "homepage": "https://github.com/tusharkandoo/CloudWise#readme",
   "dependencies": {
     "@supabase/supabase-js": "^2.121.0",
     "jspdf": "^4.2.1",

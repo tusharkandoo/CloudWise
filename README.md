@@ -3,8 +3,8 @@
 ## 1. Project Overview
 
 - **Project Name:** CloudWise
-- **Student Name:** `Uttam Upadhyay`
-- **University Roll Number:** `2500320101270`
+- **Student Name:** `Tushar Kandoo`
+- **University Roll Number:** `2500320101247`
 - **Problem Chosen:** Problem 2 — CloudWise: A Service-Model and Cost Advisor
 - **Summary:** Intelligent cloud service-model advisor, 5-option cost comparator, and 24-hour auto-scaling simulator for startups.
 
@@ -37,7 +37,9 @@ All official ABES Cloud parameters and rate card values are stored in a single c
 
 ## 3. Technical Architecture
 
-- **Architecture Diagram:** [`docs/architecture-diagram.pdf`](docs/architecture-diagram.pdf)
+- **Architecture Diagram:** [`docs/architecture-diagram.png`](docs/architecture-diagram.png) | [`docs/architecture-diagram.pdf`](docs/architecture-diagram.pdf)
+
+![CloudWise System Architecture Diagram](docs/architecture-diagram.png)
 
 | Layer | Technology & Platform | Deployment Location | Service Model | Why Selected |
 | --- | --- | --- | --- | --- |
@@ -71,7 +73,7 @@ All official ABES Cloud parameters and rate card values are stored in a single c
 ### Local Setup
 
 ```bash
-git clone https://github.com/UttamUpadhyay/CloudWise.git
+git clone https://github.com/tusharkandoo/CloudWise.git
 cd CloudWise
 npm install
 cp .env.example .env.local
@@ -112,10 +114,11 @@ npm run dev
 
 ## 7. Important Links
 
-- **Live Frontend URL:** `https://cloudwise-coral.vercel.app/`
-- **Backend `/health` URL:** `https://cloudwise-coral.vercel.app/health`
-- **GitHub Repository:** `https://github.com/UttamUpadhyay/CloudWise`
-- **Demo Video (2–3 min):** `[PLACEHOLDER — Add unlisted YouTube or Google Drive link]`
+- **Live Frontend URL:** `[PENDING — Deploying to Vercel]`
+- **Backend `/health` URL:** `[PENDING — Deploying to Vercel]`
+- **GitHub Repository:** `https://github.com/tusharkandoo/CloudWise`
+- **Architecture Diagram:** [`docs/architecture-diagram.png`](https://github.com/tusharkandoo/CloudWise/blob/main/docs/architecture-diagram.png) | [`docs/architecture-diagram.pdf`](https://github.com/tusharkandoo/CloudWise/blob/main/docs/architecture-diagram.pdf)
+- **Demo Video (2–3 min):** `[ADD YOUR DEMO VIDEO LINK HERE]`
 
 ---
 
